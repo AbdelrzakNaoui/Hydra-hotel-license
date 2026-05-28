@@ -1,0 +1,16 @@
+{
+  "hotel_info": {
+    "client_name": "Salsabil Hotel",
+    "computer_name": "DESKTOP-SERVER-PC",
+    "serial_key": "SB-2026-HOTEL-99X"
+  },
+  "license_status": {
+    "status": 1,
+    "expiration_date": "2027-12-31",
+    "block_message": "تنبيه: انتهت صلاحية ترخيص نظام فندق السلسبيل، أو تم إيقافه من قبل المطور. يرجى التواصل معنا لتجديد الاشتراك."
+  },
+  "system_updates": {
+    "latest_version": "2.2",
+    "update_url": "https://github.com/your-username/your-repo/releases"
+  }
+}
